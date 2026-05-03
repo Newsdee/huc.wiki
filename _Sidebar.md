@@ -1,7 +1,8 @@
 # HuCC Documentation
+* [Home](Home)
 
 ## Getting Started
-* [Overview](Home)
+* [Overview](Overview)
 * [New? Start Here](New-Start-Here)
 * [Your First Program](Overview#your-first-program)
 * [Build System](Overview#build-system)
