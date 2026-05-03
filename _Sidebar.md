@@ -12,6 +12,7 @@
 * [Function Index](HuCC-Reference)
 * [Graphics Functions](Ref-Graphics)
   * [Colors and Palette](Ref-Graphics#color-and-palette)
+  * [Screen and Display](Ref-Graphics#screen-and-display)
 * [Sound Functions](Ref-Sound)
 * [Input Functions](Ref-Input)
 * [Memory Functions](Ref-Memory)
