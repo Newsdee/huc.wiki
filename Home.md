@@ -4,7 +4,7 @@ Welcome to the documentation for the HuCC PC-Engine C development toolkit. This 
 ## Quick Links
 
 ### For Newcomers
-- [**New? Start Here**](getting started)— Friendly entry point: workflow at a glance, the five gotchas every new HuCC programmer trips on, and a recommended reading order
+- [**New? Start Here**](Getting Started)— Friendly entry point: workflow at a glance, the five gotchas every new HuCC programmer trips on, and a recommended reading order
 - [Overview](Overview) — Introduction to the PC-Engine hardware and HuCC compiler
 - [Your First Program](Overview#your-first-program)— A minimal "Hello World" example
 - [Build System](Overview#build-system)— How to compile and link your projects
