@@ -1,4 +1,3 @@
 ---
 
-*Documentation for HuC PC-Engine Toolchain*
-*Built from html_doc/ source*
+*HuCC WIKI - Documentation for HuCC PC-Engine Toolchain*
