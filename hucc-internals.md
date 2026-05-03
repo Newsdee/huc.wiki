@@ -1,8 +1,8 @@
 # Appendix: HuCC Compiler Internals
 
-This appendix is a tour of how HuCC actually works under the hood. It is**not required reading**for writing PC-Engine games — you can get to the credits screen of your shmup without ever opening this page. It is here for compiler hackers, contributors patching`src/hucc/`, and curious developers who want to understand the assembly their C produces.
+This appendix is a tour of how HuCC actually works under the hood. It is **not required reading** for writing PC-Engine games — you can get to the credits screen of your shmup without ever opening this page. It is here for compiler hackers, contributors patching `src/hucc/`, and curious developers who want to understand the assembly their C produces.
 
-HuCC is a small, mostly single-pass C compiler. It is descended from the public-domain Small-C lineage and has been extended with PC-Engine-specific code generation, a peephole optimizer, banked-ROM awareness, and the asset directives (`#incbin`,`#incspr`,`#inctile`, etc.) covered in the[Directives reference](ref-directives.md). The full source lives in`src/hucc/`.
+HuCC is a small, mostly single-pass C compiler. It is descended from the public-domain Small-C lineage and has been extended with PC-Engine-specific code generation, a peephole optimizer, banked-ROM awareness, and the asset directives (`#incbin`,`#incspr`,`#inctile`, etc.) covered in the [Directives reference](ref-directives). The full source lives in `src/hucc/`.
 
 ## Compilation Pipeline
 
@@ -10,11 +10,16 @@ HuCC reads C source character-by-character and emits assembly mostly as it goes.
 
 Source`.c` → Preprocessor → Lexer → Parser (expr + stmt) → Symbol Table → Code Generator → Peephole Optimizer → Assembly`.s`The`.s`output is then handed to`pceas`, which assembles it together with the HuCC runtime (in`include/hucc/`) into a flat ROM.
 
-> **[NOTE] Module Index**
-
->
-
-> [Lexer —`lex.c`](#lex)[Preprocessor —`preproc.c`](#preproc)[Expression Parser —`expr.c`](#expr)[Statement Parser —`stmt.c`](#stmt)[Symbol Table —`sym.c`](#sym)[Code Generator —`gen.c`](#gen)[Peephole Optimizer —`optimize.c`](#optimize)[Type System —`struct.c`,`enum.c`,`data.c`](#types)[Error Handler —`error.c`](#error)
+**[NOTE] Module Index**
+* [Lexer —`lex.c`](#lex)
+* [Preprocessor —`preproc.c`](#preproc)
+* [Expression Parser —`expr.c`](#expr)
+* [Statement Parser —`stmt.c`](#stmt)
+* [Symbol Table —`sym.c`](#sym)
+* [Code Generator —`gen.c`](#gen)
+* [Peephole Optimizer —`optimize.c`](#optimize)
+* [Type System —`struct.c`,`enum.c`,`data.c`](#types)
+* [Error Handler —`error.c`](#error)
 
 ---
 
@@ -37,7 +42,6 @@ needsemicolon()void needsemicolon(void)Convenience wrapper: tries`match(";")`, a
 alpha() / numeric() / alphanum()int alpha(char c), int numeric(char c), int alphanum(char c)Character-class predicates. Used by the parser to decide where an identifier ends or whether a literal is numeric.
 
 ============ PREPROC ============
-
 ## Preprocessor (`preproc.c`)
 
 The preprocessor runs in lockstep with the lexer — each time the lexer needs a new line, the preprocessor fetches one, expands macros, evaluates conditional directives, and resolves`#include`s. It does*not*produce a fully preprocessed file on disk before parsing begins.
