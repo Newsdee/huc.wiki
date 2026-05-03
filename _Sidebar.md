@@ -3,7 +3,7 @@
 
 ## Getting Started
 * [Overview](Overview)
-* [New? Start Here](New-Start-Here)
+* [New? Start Here](Getting-Started)
 * [Your First Program](Overview#your-first-program)
 * [Build System](Overview#build-system)
 * [Memory Model](Overview#memory-model)
