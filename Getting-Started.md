@@ -78,11 +78,11 @@ The[Memory Reference](ref-memory.md)has the full story; the rule of thumb is: sm
 
 > **[NOTE] Recommended Reading Order**
 >
-> 1. [Overview](overview.md)— proper hardware, memory model, build system, and language differences.
-2. [Example Projects](examples.md)— start with the Obeybrew tutorials, then the shmup or scrolling demos.
-3. [Graphics Functions](ref-graphics.md)and[Directives & Macros](ref-directives.md)— the two references you will use most often.
-4. [Sound Functions](ref-sound.md)when you're ready to add music and SFX.
-5. [HuCC Compiler Internals](hucc-internals.md)(appendix) — only if you're curious how the compiler works under the hood, or you're hunting a compiler bug.
+> 1. [Overview](Overview)— proper hardware, memory model, build system, and language differences.
+2. [Example Projects](Examples)— start with the Obeybrew tutorials, then the shmup or scrolling demos.
+3. [Graphics Functions](ref-graphics)and[Directives & Macros](ref-directives.md)— the two references you will use most often.
+4. [Sound Functions](ref-sound)when you're ready to add music and SFX.
+5. [HuCC Compiler Internals](hucc-internals)(appendix) — only if you're curious how the compiler works under the hood, or you're hunting a compiler bug.
 
 ---
 
