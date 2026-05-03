@@ -37,26 +37,26 @@ The PC-Engine is a constrained machine, and C does not behave exactly the way it
 
 Common pattern: a 16-bit value where the high byte is "whole pixels" and the low byte is "subpixel" (1/256ths). For trigonometry, use the`trig8.h`lookup tables instead of `sin()`/`cos()`.
 
-> **[WARNING] 2. The stack is tiny — and overflows silently**
+> **[WARNING] 2. The stack is tiny ... and overflows silently**
 >
-> The C zero-page stack is only**96–128 bytes**. Every local variable costs 2 bytes*even if it's a `char`*. Function arguments cost 2 bytes each. A 5-deep call chain with 4 locals per function already eats ~50 bytes.
+> The C zero-page stack is only **96–128 bytes**. Every local variable costs 2 bytes *even if it's a `char`*. Function arguments cost 2 bytes each. A 5-deep call chain with 4 locals per function already eats ~50 bytes.
 
-When the stack pointer wraps past`$00`there is no trap, no error, no crash dump — it just silently corrupts compiler scratch and (with HuTrack) sound engine variables. Symptoms: "impossible" variable values, garbage rendering, audio glitches, hangs.
+When the stack pointer wraps past `$00` there is no trap, no error, no crash dump — it just silently corrupts compiler scratch and (with HuTrack) sound engine variables. Symptoms: "impossible" variable values, garbage rendering, audio glitches, hangs.
 
 **Defenses:**avoid recursion (or compile with`-fno-recursive` to move locals to BSS), avoid large local arrays, promote temporaries to file-scope globals, and check `__sp` in your debugger when something gets weird.
 
-> **[WARNING] 3.charis unsigned by default**
+> **[WARNING] 3.char is unsigned by default**
 >
 > HuCC defines `char` as**unsigned (0–255)**. This trips up code ported from other compilers in two ways:
 
 - `-1`sentinels do not work. Storing`-1`in a`char`gives`0xFF`, and `if (c == -1)`compares`255 == -1`via integer promotion — always false. Use`0xFF`as your sentinel instead, or use `int`.
 - Subtracting `char`s wraps. `(char)0 - (char)5` is `251`, not`-5`. Don't test the sign of a `char` difference; compare positions directly.
 
-> **[WARNING] 4.constarrays still cost WRAM**
+> **[WARNING] 4.const arrays still cost WRAM**
 >
-> Despite what you might expect,**HuCC places initialized `const`arrays in BSS, not in ROM**. A `const unsigned char lut[256]`consumes 256 bytes of your precious 8 KB WRAM, exactly the same as a non-const array.
+> Despite what you might expect,**HuCC places initialized `const` arrays in BSS, not in ROM**. A `const unsigned char lut[256]`consumes 256 bytes of your precious 8 KB WRAM, exactly the same as a non-const array.
 
-To keep big lookup tables in ROM at zero RAM cost, use`#incbin (symbol, "data.bin")`. Access via `farmemcpy()`for bulk reads, or direct array indexing for occasional reads (HuCC handles the bank mapping for you).
+To keep big lookup tables in ROM at zero RAM cost, use `#incbin (symbol, "data.bin")`. Access via `farmemcpy()`for bulk reads, or direct array indexing for occasional reads (HuCC handles the bank mapping for you).
 
 > **[WARNING] 5. ROM is banked — and you'll see it eventually**
 >
