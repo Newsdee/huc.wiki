@@ -10,24 +10,24 @@ Welcome to the documentation for the HuCC PC-Engine C development toolkit. This 
 - [Build System](Overview#build-system)— How to compile and link your projects
 
 ### API Reference
-- [Function Index](hucc-reference.md)— Overview of all HuCC functions
-- [Graphics Functions](ref-graphics.md)— VRAM, sprites, palettes, scrolling
-- [Sound Functions](ref-sound.md)— PSG, ADPCM, HuTrack integration
-- [Input Functions](ref-input.md)— Joypad, mouse, multitap support
-- [Memory Functions](ref-memory.md)— Strings, ROM access, random numbers
-- [Directives & Macros](ref-directives.md)— #incbin, #inctile, #incpal, etc.
+- [Function Index](hucc-reference)— Overview of all HuCC functions
+- [Graphics Functions](ref-graphics)— VRAM, sprites, palettes, scrolling
+- [Sound Functions](ref-sound)— PSG, ADPCM, HuTrack integration
+- [Input Functions](ref-input)— Joypad, mouse, multitap support
+- [Memory Functions](ref-memory)— Strings, ROM access, random numbers
+- [Directives & Macros](ref-directives)— #incbin, #inctile, #incpal, etc.
 
 ### Example Projects
-- [Example Projects](examples.md)— Compilable sample code
-- [Obeybrew Tutorials](examples.md#tutorials)— Step-by-step learning path
-- [Shoot 'em up Demo](examples.md#shmup)— Full game with sprites and collision
-- [Scrolling Demo](examples.md#scrolling)— Split-screen scrolling techniques
+- [Example Projects](examples)— Compilable sample code
+- [Obeybrew Tutorials](examples#tutorials)— Step-by-step learning path
+- [Shoot 'em up Demo](examples#shmup)— Full game with sprites and collision
+- [Scrolling Demo](examples#scrolling)— Split-screen scrolling techniques
 
 ### Utility Tools
-- [Utility Tools](tools.md)— Asset conversion and compression utilities
-- [pce2png](tools.md#pce2png)— Convert emulator memory dumps to images
-- [wav2vox](tools.md#wav2vox)— Convert WAV to ADPCM VOX format
-- [mod2mml](tools.md#mod2mml)— Convert MOD tracker files to MML
+- [Utility Tools](tools)— Asset conversion and compression utilities
+- [pce2png](tools#pce2png)— Convert emulator memory dumps to images
+- [wav2vox](tools#wav2vox)— Convert WAV to ADPCM VOX format
+- [mod2mml](tools#mod2mml)— Convert MOD tracker files to MML
 
 ---
 
@@ -38,7 +38,7 @@ Welcome to the documentation for the HuCC PC-Engine C development toolkit. This 
 | pceas | src/mkit/as/ | PC-Engine 6502-compatible assembler |
 | isolink | src/isolink/ | CD-ROM linker |
 | tgemu | tgemu/ | Built-in emulator for test verification |
-| huc | src/huc/ | an older compiler, which inspired the creation HuCC (deprecated but kept for historical purposes) |
+| huc | src/huc/ | an older compiler, which inspired the creation HuCC (deprecated but kept for backwards compatibility) |
 
 ## Hardware Overview
 The PC-Engine (TurboGrafx-16) is a 16-bit console released by NEC in 1987. Key specifications:
@@ -52,4 +52,4 @@ The PC-Engine (TurboGrafx-16) is a 16-bit console released by NEC in 1987. Key s
 
 > **[NOTE] Note**
 >
-> This documentation focuses on**HuCC**, the CD-ROM C compiler. The legacy`huc`compiler (for HuCard ROMs) shares much of the same syntax but has a different library and output format.
+> This documentation focuses on**HuCC**, the latest and most advanced C compiler for the PC Engine. The legacy `huc` compiler shares much of the same syntax but has a different library only kept for compatibility (porting your project to HuCC is highly encouraged).
