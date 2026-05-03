@@ -16,6 +16,7 @@
   * [VRAM Access](Ref-Graphics#vram-access)
   * [Sprites](Ref-Graphics#sprites)
   * [Scrolling](Ref-Graphics#scrolling)
+  * [Tile Maps](Ref-Graphics#tilemaps-chr--blk-maps)
 * [Sound Functions](Ref-Sound)
 * [Input Functions](Ref-Input)
 * [Memory Functions](Ref-Memory)
