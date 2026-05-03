@@ -13,6 +13,7 @@
 * [Graphics Functions](Ref-Graphics)
   * [Colors and Palette](Ref-Graphics#color-and-palette)
   * [Screen and Display](Ref-Graphics#screen-and-display)
+  * [VRAM Access](Ref-Graphics#vram-access)
 * [Sound Functions](Ref-Sound)
 * [Input Functions](Ref-Input)
 * [Memory Functions](Ref-Memory)
