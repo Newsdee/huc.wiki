@@ -52,4 +52,4 @@ The PC-Engine (TurboGrafx-16) is a 16-bit console released by NEC in 1987. Key s
 
 > **[NOTE] Note**
 >
-> This documentation focuses on**HuCC**, the latest and most advanced C compiler for the PC Engine. The legacy `huc` compiler shares much of the same syntax but has a different library only kept for compatibility (porting your project to HuCC is highly encouraged).
+> This documentation focuses on **HuCC**, the latest and most advanced C compiler for the PC Engine, TurboGrafx-16, SuperGrafx, and Duo models. The legacy `huc` compiler shares much of the same syntax but has a different library only kept for compatibility (porting your project to HuCC is highly encouraged).
