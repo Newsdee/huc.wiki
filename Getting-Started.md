@@ -52,11 +52,13 @@ When the stack pointer wraps past `$00` there is no trap, no error, no crash dum
 - `-1`sentinels do not work. Storing`-1`in a`char`gives`0xFF`, and `if (c == -1)`compares`255 == -1`via integer promotion — always false. Use`0xFF`as your sentinel instead, or use `int`.
 - Subtracting `char`s wraps. `(char)0 - (char)5` is `251`, not`-5`. Don't test the sign of a `char` difference; compare positions directly.
 
-> **[WARNING] 4.const arrays still cost WRAM**
+> **[WARNING] 4.const data goes in ROM, but #incbin access needs special care**
 >
-> Despite what you might expect,**HuCC places initialized `const` arrays in BSS, not in ROM**. A `const unsigned char lut[256]`consumes 256 bytes of your precious 8 KB WRAM, exactly the same as a non-const array.
+> **`const` arrays go to ROM** (in MPR3/MPR4 banks), NOT WRAM. A `const unsigned char lut[256]` costs zero bytes of your precious 8 KB WRAM.
 
-To keep big lookup tables in ROM at zero RAM cost, use `#incbin (symbol, "data.bin")`. Access via `farmemcpy()`for bulk reads, or direct array indexing for occasional reads (HuCC handles the bank mapping for you).
+However, **`#incbin` data cannot be accessed with array syntax anymore**. The compiler used to silently convert array accesses like `my_data[i]` into `farpeek()` calls — this "compiler lie" was removed so you see the actual cost. Now you must call `farpeek(addr)` or `farpeekw(addr)` manually for ROM reads, which makes the performance implications clear.
+
+If you manually map const data into MPR2/MPR3/MPR4, you can access it as a local array (absolute address + indexing). Library functions must preserve MPR3 and MPR4 when executing.
 
 > **[WARNING] 5. ROM is banked — and you'll see it eventually**
 >
