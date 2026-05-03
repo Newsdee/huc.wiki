@@ -1,7 +1,7 @@
 # New? Start Here
 If you already write C, you are halfway there. You don't need to master 6502 assembly to ship something on the PC-Engine (TurboGrafx-16). HuCC bridges the gap: you write C, it generates assembly, and`pceas`turns that into a ROM the hardware can run.
 
-This page is the friendly entry point. The[Overview](overview.md)goes deeper into hardware specifics, memory model, and the build system once you're ready.
+This page is the friendly entry point. The [Overview](overview.md) goes deeper into hardware specifics, memory model, and the build system once you're ready.
 
 ## What is HuCC?
 HuCC is a specialized C compiler for the PC-Engine. It is*not*GCC, Clang, or MSVC — it is a small single-pass compiler tuned for the extreme constraints of a 1987 console: an 8 KB WRAM, 64 KB of VRAM, a 96–128 byte zero-page stack, and an 8 KB-banked ROM up to 8 MB. It outputs an assembly file that`pceas`assembles into a`.pce`ROM image.
