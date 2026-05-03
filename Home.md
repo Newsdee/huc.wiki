@@ -43,12 +43,12 @@ Welcome to the documentation for the HuCC PC-Engine C development toolkit. This 
 ## Hardware Overview
 The PC-Engine (TurboGrafx-16) is a 16-bit console released by NEC in 1987. Key specifications:
 
-- **CPU:**HuC6280 — 8/16-bit 6502-compatible at 7.16 MHz (max) / 1.79 MHz (slow mode), with built-in 6-channel PSG. NTSC and PAL variants exist.
-- **VRAM:**64 KB (32K 16-bit words) inside the HuC6270 VDC; not memory-mapped, accessed via VDC registers. Stores BAT, CHR tiles, sprite patterns, and the SATB.
-- **WRAM:**8 KB physical (bank`$F8`), normally mapped via MPR1 to logical`$2000–$3FFF`. Holds BSS, heap, and the C ZP stack at`$2008–$2067`.
-- **Video:**HuC6270 VDC + HuC6260 VCE — 256x224 (or 240x208) pixels, 32 palettes of 16 colors (16 BG + 16 sprite), 64 hardware sprites.
-- **Audio:**6-channel PSG inside the HuC6280 (channels 5–6 also act as DDA/PCM); CD-ROM System Card adds 1 ADPCM channel.
-- **Cartridge:**Up to 8 MB ROM with bank switching (MPR0–MPR7 registers, 8 KB banks).
+- **CPU:** HuC6280 — 8/16-bit 6502-compatible at 7.16 MHz (max) / 1.79 MHz (slow mode), with built-in 6-channel PSG. NTSC and PAL variants exist.
+- **VRAM:** 64 KB (32K 16-bit words) inside the HuC6270 VDC; not memory-mapped, accessed via VDC registers. Stores BAT, CHR tiles, sprite patterns, and the SATB.
+- **WRAM:** 8 KB physical (bank`$F8`), normally mapped via MPR1 to logical`$2000–$3FFF`. Holds BSS, heap, and the C ZP stack at`$2008–$2067`.
+- **Video:** HuC6270 VDC + HuC6260 VCE — 256x224 (or 240x208) pixels, 32 palettes of 16 colors (16 BG + 16 sprite), 64 hardware sprites.
+- **Audio:** 6-channel PSG inside the HuC6280 (channels 5–6 also act as DDA/PCM); CD-ROM System Card adds 1 ADPCM channel.
+- **Cartridge:** Up to 8 MB ROM with bank switching (MPR0–MPR7 registers, 8 KB banks).
 
 > **[NOTE] Note**
 >
