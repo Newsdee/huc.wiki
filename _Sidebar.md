@@ -11,6 +11,7 @@
 ## HuCC Reference
 * [Function Index](HuCC-Reference)
 * [Graphics Functions](Ref-Graphics)
+  * [Colors and Palettes](Ref-Graphics)
 * [Sound Functions](Ref-Sound)
 * [Input Functions](Ref-Input)
 * [Memory Functions](Ref-Memory)
