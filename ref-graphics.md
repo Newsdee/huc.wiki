@@ -141,5 +141,5 @@ Each chrmap/blkmap entry point has an`sgx_`-prefixed twin (`sgx_set_chrmap`,`sgx
 ---
 
 ## See Also
-- [Function Index](hucc-reference.md)— Overview of all HuCC functions
-- [Scrolling Demo](examples.md#scrolling)— Full compilable example project
+- [Function Index](hucc-reference)— Overview of all HuCC functions
+- [Scrolling Demo](examples#scrolling)— Full compilable example project
