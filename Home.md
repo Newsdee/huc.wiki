@@ -4,30 +4,30 @@ Welcome to the documentation for the HuCC PC-Engine C development toolkit. This 
 ## Quick Links
 
 ### For Newcomers
-- [**New? Start Here**](Getting-Started)— Friendly entry point: workflow at a glance, the five gotchas every new HuCC programmer trips on, and a recommended reading order
-- [Overview](Overview) — Introduction to the PC-Engine hardware and HuCC compiler
-- [Your First Program](Overview#your-first-program)— A minimal "Hello World" example
-- [Build System](Overview#build-system)— How to compile and link your projects
+- [**New? Start Here**](Getting-Started)- Friendly entry point: workflow at a glance, the five gotchas every new HuCC programmer trips on, and a recommended reading order
+- [Overview](Overview) - Introduction to the PC-Engine hardware and HuCC compiler
+- [Your First Program](Overview#your-first-program)- A minimal "Hello World" example
+- [Build System](Overview#build-system)- How to compile and link your projects
 
 ### API Reference
-- [Function Index](hucc-reference)— Overview of all HuCC functions
-- [Graphics Functions](ref-graphics)— VRAM, sprites, palettes, scrolling
-- [Sound Functions](ref-sound)— PSG, ADPCM, HuTrack integration
-- [Input Functions](ref-input)— Joypad, mouse, multitap support
-- [Memory Functions](ref-memory)— Strings, ROM access, random numbers
-- [Directives & Macros](ref-directives)— #incbin, #inctile, #incpal, etc.
+- [Function Index](hucc-reference)- Overview of all HuCC functions
+- [Graphics Functions](ref-graphics)- VRAM, sprites, palettes, scrolling
+- [Sound Functions](ref-sound)- PSG, ADPCM, HuTrack integration
+- [Input Functions](ref-input)- Joypad, mouse, multitap support
+- [Memory Functions](ref-memory)- Strings, ROM access, random numbers
+- [Directives & Macros](ref-directives)- #incbin, #inctile, #incpal, etc.
 
 ### Example Projects
-- [Example Projects](examples)— Compilable sample code
-- [Obeybrew Tutorials](examples#tutorials)— Step-by-step learning path
-- [Shoot 'em up Demo](examples#shmup)— Full game with sprites and collision
-- [Scrolling Demo](examples#scrolling)— Split-screen scrolling techniques
+- [Example Projects](examples)- Compilable sample code
+- [Obeybrew Tutorials](examples#tutorials)- Step-by-step learning path
+- [Shoot 'em up Demo](examples#shmup)- Full game with sprites and collision
+- [Scrolling Demo](examples#scrolling)- Split-screen scrolling techniques
 
 ### Utility Tools
-- [Utility Tools](tools)— Asset conversion and compression utilities
-- [pce2png](tools#pce2png)— Convert emulator memory dumps to images
-- [wav2vox](tools#wav2vox)— Convert WAV to ADPCM VOX format
-- [mod2mml](tools#mod2mml)— Convert MOD tracker files to MML
+- [Utility Tools](tools)- Asset conversion and compression utilities
+- [pce2png](tools#pce2png)- Convert emulator memory dumps to images
+- [wav2vox](tools#wav2vox)- Convert WAV to ADPCM VOX format
+- [mod2mml](tools#mod2mml)- Convert MOD tracker files to MML
 
 ---
 
